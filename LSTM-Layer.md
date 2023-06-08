@@ -1,7 +1,8 @@
+# LSTM Layer
 ```ruby
 layer_lstm(units, return_sequences = FALSE, input_shape = c(num_features, ncol(train_data)-1)) 
 ```
-
+## In detail
 In the above code snippet, `layer_lstm` is a function used in a deep learning framework, such as Keras or TensorFlow, to create an LSTM (Long Short-Term Memory) layer. The `layer_lstm` function takes several arguments:
 
 - `units`: The number of LSTM units or cells in the layer. This parameter determines the dimensionality of the output space.
