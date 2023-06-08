@@ -1,4 +1,4 @@
-# LSTM Layer
+# [LSTM Layer](https://github.com/hasanmisaii/Deep-Learning-Using-R/blob/fff14e3f0fedb41036e202597a908af78e57b621/LSTM.R)
 ```ruby
 layer_lstm(units, return_sequences = FALSE, input_shape = c(num_features, ncol(train_data)-1)) 
 ```
