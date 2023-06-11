@@ -1,7 +1,7 @@
 # [Bi-RNN](https://github.com/hasanmisaii/Deep-Learning-Using-R/blob/d6b25764c5d6ad420d2c22e77b6c646b2b83c2f8/Bi-RNN.R)
 
 ```Ruby
- bidirectional(layer_simple_rnn(units, return_sequences = FALSE), input_shape = c(num_features, ncol(train_data) - 1))
+ bidirectional(layer_simple_rnn(units, return_sequences = FALSE), input_shape = c(look_back, ncol(train_data) - 1))
 ```
 
 ## In detail 
